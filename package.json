@@ -15,7 +15,7 @@
   "dependencies": {
     "cordova-plugin-dialogs": "^2.0.1",
     "cordova-plugin-whitelist": "1",
-    "cordova-windows": "^6.0.1",
+    "cordova-windows": "^7.0.1",
     "phonegap-plugin-barcodescanner": "^8.0.1"
   },
   "devDependencies": {
